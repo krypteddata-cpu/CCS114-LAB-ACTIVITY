@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #111, #8b0000);
+    padding: 100px 0;
+}
+
+.card {
+    border: 1px solid #ddd;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.progress {
+    height: 22px;
+}
+
+.progress-90 {
+    width: 90%;
+}
+
+.progress-95 {
+    width: 95%;
+}
+
+.progress-85 {
+    width: 85%;
+}
+
+.progress-80 {
+    width: 80%;
+}
+
+footer {
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 70px 0;
+    }
+}
